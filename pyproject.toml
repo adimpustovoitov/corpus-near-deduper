@@ -1,0 +1,9 @@
+[project]
+name = "corpus-near-deduper"
+version = "0.1.0"
+description = "Remove near-duplicate paragraphs from text corpora using shingle hashes."
+authors = [{ name = "Timo Schulz" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+corpusdedupe = "corpusdedupe:main"
